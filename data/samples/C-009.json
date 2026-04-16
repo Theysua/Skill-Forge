@@ -1,0 +1,17 @@
+{
+  "task_id": "C-009",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "Free Service Abonné\n75371 Paris Cedex 08\n\nde Lattre Alexis\n35 RUE du logiciel libre\n69100 VILLEURBANNE\n\nAdresse email de contact\nalexis@via.ecp.fr\n\nNom de l’abonné\nde Lattre Alexis\n\nNuméro de ligne\nFO10479674\n\nAdresse de l’installation\n35 RUE du logiciel libre\n69100 VILLEURBANNE\n\nId.client\n10577874\n\nFacture n°562044387 du 02 Juillet 2015\nDate limite de paiement le 05 Juillet 2015\n\n29.99 € TTC\nMontant EUR HT\n\nMontant TVA\n\nMontant EUR TTC\n\nAbonnements, forfaits et options\nCommunications\nServices ponctuels ou occasionnels\n\n24.99\n0.00\n0.00\n\n5.00\n0.00\n0.00\n\n29.99\n0.00\n0.00\n\nTotal facture\nTVA 20% payée sur les encaissements\n\n24.99\n\n5.00\n5.00\n\n29.99\n\nLes montants unitaires étant arrondis, leur somme peut différer du montant total à payer.\nSomme à payer\n\n29.99 € TTC\n\nAvis de prélèvement automatique\nMontant du prélèvement :\n29.99 €\n\nPrélèvement à partir du :\n\n05 Juillet 2015\n\nLa somme à payer sera prélevée sur le compte désigné ci−dessous :\nNom de la banque :\n\nBIC :\n\nIBAN :\nFR76 ***************************\n\nA l’occasion d’un premier prélèvement ou de toute modification ultérieure, il est recommandé de vérifier ces indications et de\nsignaler toute anomalie à votre service abonné.\n\nService Clients\nPour vous informer sur nos tarifs ou pour toute question concernant votre facture, contactez le Service Clients.\n• Téléphone : 32 44 : Gratuité du temps d’attente à partir d’une Freebox, coût de cnx à 7,8 cts. Tarif à la mn en HP : 2,8 e\nHC : 1,4 cts/mn, du Lundi au Dimanche, de 7h à 0h.\n• Courrier : Free Service Abonné 75371 Paris Cedex 08\nvotre Espace Abonné, rubrique \"Mon abonnement\" / \"Consulter mes Conditions Générales de Vente\" /\n• Internet : Sur\n\"Brochure tarifaire\", sur free.fr. Posez vos questions à l’adresse suivante : http://www.free.fr/assistance/\nAu verso, vous trouverez le détail de votre facture Free\nFree SAS au capital de 3.441.812 Euros − B 421 938 861 RCS Paris − Siège social: 8 rue de la Ville l’Évèque 75008 Paris − N° de TVA intra communautaire: FR 604 219 388 61\n\n\fFacture n°562044387 du 02 Juillet 2015\nPage 2 / 2\n\nFacture n°562044387 du 02 Juillet 2015\n\nDétail de votre consommation\n\nAbonnements, forfaits et options\n\n29.99 € TTC\nPrix unitaire/mois\nEUR TTC\n\nMontant\nEUR HT\n\nFree Haut Débit du 1er au 31 Juillet 2015\n\nTotal facture\n\n% TVA\n\nMontant\nEUR TTC\n\n29.99\n\n24.99\n\nLes montants unitaires étant arrondis, leur somme peut différer du montant total à payer\n\n29.99",
+  "expected": {
+    "invoice_number": "562044387",
+    "total": "29.99",
+    "date": "2015-07-02"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "free_fiber.pdf"
+  }
+}

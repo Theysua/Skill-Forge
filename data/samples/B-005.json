@@ -1,0 +1,18 @@
+{
+  "task_id": "B-005",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 35876\n\nBill To:\n\nShip To:\n\nAaron Smayling\n\n10035, New York City,\nNew York, United\nStates\n\nDate:\n\nJul 26 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$727.94\n\nItem\n\nQuantity\n\nXerox 1956\n\n11\n\nRate\n\nAmount\n\n$65.78\n\n$723.58\n\nPaper, Office Supplies, OFF-PA-6512\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : US-2012-AS10045140-41116\n\nSubtotal:\n\n$723.58\n\nShipping:\n\n$4.36\n\nTotal:\n\n$727.94",
+  "expected": {
+    "invoice_number": "35876",
+    "vendor": "Aaron Smayling",
+    "total": "727.94",
+    "date": "2012-07-26"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Smayling_35876.pdf"
+  }
+}

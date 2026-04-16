@@ -1,0 +1,14 @@
+{
+  "name": "invoice_public",
+  "fields": [
+    "invoice_number",
+    "vendor",
+    "total",
+    "date"
+  ],
+  "required": [
+    "invoice_number",
+    "total",
+    "date"
+  ]
+}

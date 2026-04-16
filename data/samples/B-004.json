@@ -1,0 +1,18 @@
+{
+  "task_id": "B-004",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 15978\n\nBill To:\n\nShip To:\n\nAaron Smayling\n\nRome, Lazio, Italy\n\nDate:\n\nMar 31 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$1,910.35\n\nItem\n\nQuantity\n\nApple Signal Booster, Full Size\n\n6\n\nRate\n\nAmount\n\n$496.58\n\n$2,979.50\n\nPhones, Technology, TEC-PH-3144\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : IT-2012-AS1004564-40999\n\nSubtotal:\n\n$2,979.50\n\nDiscount (40%):\n\n$1,191.80\n\nShipping:\n\n$122.65\n\nTotal:\n\n$1,910.35",
+  "expected": {
+    "invoice_number": "15978",
+    "vendor": "Aaron Smayling",
+    "total": "1910.35",
+    "date": "2012-03-31"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Smayling_15978.pdf"
+  }
+}

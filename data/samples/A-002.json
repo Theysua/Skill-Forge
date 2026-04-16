@@ -1,0 +1,18 @@
+{
+  "task_id": "A-002",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 36259\n\nBill To:\n\nShip To:\n\nAaron Bergman\n\n98103, Seattle,\nWashington, United\nStates\n\nDate:\n\nMar 06 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$58.11\n\nItem\n\nQuantity\n\nNewell 330\n\n3\n\nRate\n\nAmount\n\n$17.94\n\n$53.82\n\nArt, Office Supplies, OFF-AR-5309\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AB10015140-40974\n\nSubtotal:\n\n$53.82\n\nShipping:\n\n$4.29\n\nTotal:\n\n$58.11",
+  "expected": {
+    "invoice_number": "36259",
+    "vendor": "Aaron Bergman",
+    "total": "58.11",
+    "date": "2012-03-06"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Bergman_36259.pdf"
+  }
+}

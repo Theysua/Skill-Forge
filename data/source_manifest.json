@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "name": "femstac/Sample-Pdf-invoices",
+      "url": "https://github.com/femstac/Sample-Pdf-invoices",
+      "used_for": "A and B groups",
+      "note": "Repository README says the PDFs are synthetic and based on Tableau Global Superstore data.",
+      "sample_count": 20
+    },
+    {
+      "name": "invoice-x/invoice2data",
+      "url": "https://github.com/invoice-x/invoice2data",
+      "used_for": "C group",
+      "license": "MIT",
+      "sample_count": 10
+    }
+  ],
+  "total_samples": 30
+}

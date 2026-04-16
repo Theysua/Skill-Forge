@@ -1,0 +1,18 @@
+{
+  "task_id": "A-006",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 37425\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\n94109, San\nFrancisco, California,\nUnited States\n\nDate:\n\nOct 24 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$160.94\n\nItem\n\nQuantity\n\nGBC VeloBind Cover Sets\n\n4\n\nRate\n\nAmount\n\n$49.41\n\n$197.63\n\nBinders, Office Supplies, OFF-BI-4372\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : US-2012-AH10030140-41206\n\nSubtotal:\n\n$197.63\n\nDiscount (20%):\n\n$39.53\n\nShipping:\n\n$2.84\n\nTotal:\n\n$160.94",
+  "expected": {
+    "invoice_number": "37425",
+    "vendor": "Aaron Hawkins",
+    "total": "160.94",
+    "date": "2012-10-24"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_37425.pdf"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "B-007",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 16384\n\nBill To:\n\nShip To:\n\nAdam Hart\n\nNottingham, England,\nUnited Kingdom\n\nDate:\n\nDec 08 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$6,208.84\n\nItem\n\nQuantity\n\nBush Stackable Bookrack, Pine\n\n7\n\nRate\n\nAmount\n\n$874.02\n\n$6,118.14\n\nBookcases, Furniture, FUR-BO-3647\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : ES-2012-AH10075139-41251\n\nSubtotal:\n\n$6,118.14\n\nShipping:\n\n$90.70\n\nTotal:\n\n$6,208.84",
+  "expected": {
+    "invoice_number": "16384",
+    "vendor": "Adam Hart",
+    "total": "6208.84",
+    "date": "2012-12-08"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Adam Hart_16384.pdf"
+  }
+}

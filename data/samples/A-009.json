@@ -1,0 +1,18 @@
+{
+  "task_id": "A-009",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 40101\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\n10035, New York City,\nNew York, United\nStates\n\nDate:\n\nDec 30 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$58.00\n\nItem\n\nQuantity\n\nAvery 51\n\n3\n\nRate\n\nAmount\n\n$18.90\n\n$56.70\n\nLabels, Office Supplies, OFF-LA-3231\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AH10030140-41273\n\nSubtotal:\n\n$56.70\n\nShipping:\n\n$1.30\n\nTotal:\n\n$58.00",
+  "expected": {
+    "invoice_number": "40101",
+    "vendor": "Aaron Hawkins",
+    "total": "58.00",
+    "date": "2012-12-30"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_40101.pdf"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "task_id": "C-003",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "Retail Invoices/Bill\nInvoice No : # BLR_WFLD20151000982590\n\nSold By : WS Retail Services Pvt. Ltd.,\nWarehouse Address: NO. 42/1 & 43, KACHERAKANAHALLI VILLAGE,, JADIGENAHALLI HOBLI, HOSKOTE TALUK, Bangalore, Karnataka, India - 560067\n\nOrder ID: OD304175096047380001\nOrder Date: 15-10-2015\nInvoice Date: 20-10-2015\nVAT/TIN: 29670869006\nService tax #: AAACW8725FSD001\n\nBilling Address\nAnushrut Singh\n3/64, Vishwas Khand,Gomti Nagar,,\nnear Fun republic mall and nehru\nenclave.\nLucknow 226010 Uttar Pradesh\nPhone: 8756390642\n\nProduct\n\nTitle\n\nMemory cards\nFSN:\n\nSanDisk Ultra 16 GB MicroSDHC Class\n10 48 MB/s Memory Card\n\nACCEA5E3GPBQJ9P9\n\nPrice is inclusive of Promotional Discount of Rs -40.00,\n\nShipping Address\nAnushrut Singh\n3/64, Vishwas Khand,Gomti Nagar,,\nnear Fun republic mall and nehru\nenclave.\nLucknow 226010 Uttar Pradesh\nPhone: 8756390642\nQty\n\nPrice\n\n1\n\n278.61\n\n1\n\n278.61\n\nTax(%)\n14.50%\nCST\n\n*Keep this invoice and\nmanufacturer box for\nwarranty purposes.\n\nTax\n\nTotal\n\n40.39\n\n319.00\n\n40.39\n\n319.00\n\nWID: VM72516\n\nTotal\n\nGrand Total\n*This is a computer generated invoice.\n\n319.00\nWS Retail Services Pvt. Ltd :\n\n(Authorized Signatory)\n\nOrdered Through :\nFlipkart.com Customer Care : 1800 208 9898 || www.flipkart.com/support\nReturns Policy: At Flipkart we try to deliver perfectly each and every time. But in the off-chance that you need to return the item, please do so with the original Brand\nbox/price tag, original packing and invoice without which it will be really difficult for us to act on your request. Please help us in helping you. Terms and conditions apply.\nThe goods sold as part of this shipment are intended for end user consumption / retail sale and not for re-sale.\nRegd. office: WS Retail Services Private Limited, Ozone Manay Tech Park, No 56/18, 'B' Block, 9th Floor, Garvebhavipalya, Hosur Road, Bangalore-560068, Karnataka, India, Phone No : 91\n80 49083999. CIN : U72900KA2009PTC050123.\n\nPL:\n\nT:\n\nPack: BX\n\nS: S132415345\n\npage 1 of 1",
+  "expected": {
+    "invoice_number": "BLR_WFLD20151000982590",
+    "total": "319.0",
+    "date": "2015-10-20"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "FlipkartInvoice.pdf"
+  }
+}

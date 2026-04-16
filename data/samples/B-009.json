@@ -1,0 +1,18 @@
+{
+  "task_id": "B-009",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 30845\n\nBill To:\n\nShip To:\n\nAdam Hart\n\nMelton, Victoria,\nAustralia\n\nDate:\n\nSep 11 2012\n\nShip Mode:\n\nSecond Class\n\nBalance Due:\n\n$1,866.95\n\nItem\n\nQuantity\n\nKonica Inkjet, White\n\n4\n\nRate\n\nAmount\n\n$745.42\n\n$2,981.66\n\nMachines, Technology, TEC-MA-5007\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : ID-2012-AH100757-41163\n\nSubtotal:\n\n$2,981.66\n\nDiscount (40%):\n\n$1,192.66\n\nShipping:\n\n$77.95\n\nTotal:\n\n$1,866.95",
+  "expected": {
+    "invoice_number": "30845",
+    "vendor": "Adam Hart",
+    "total": "1866.95",
+    "date": "2012-09-11"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Adam Hart_30845.pdf"
+  }
+}

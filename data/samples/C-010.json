@@ -1,0 +1,17 @@
+{
+  "task_id": "C-010",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "PAYMENT RECEIPT\n\nGuest Name: Sanjay\n\nDate: 31/12/2017\n\nHotel Details\nOYO 4189 Resort Nanganallur,\n25,Vembuliamman Koil Street,, Pazhavanthangal, Chennai\n\nCheck In\n31/12/2017\n\nCheck Out\n01/01/2018\n\nBooking ID\nIBZY2087\n\nPayment Mode\nCash at Hotel\n\nDESCRIPTION\n\nRooms\n1\n\nRATE\n\nRoom Charges\n\nRs 1939 x 1 Night x 1 Room\n\nAMOUNT\n\nRs 1939\n\nRs 1939\n\nGrand Total\n\nPayment received by OYO\n\nPaid through Cash At Hotel (Rs 1939)\n\nRs 1939\n\nBalance ( if any )\n\nRs 0\n\nPlease Note: Amount payable is inclusive of Central & State Goods & Services Tax at applicable slab rates. Please ask Hotel\nfor invoice at the time of check-out.\n\nNote : All Payment to be made in favor of\nOravel Stays Pvt. Ltd.\n\nBank Name\n\nAccount No.\n\nHDFC Bank\n\n00030340067212\n\nAddress\n\nIFSC CODE\n\n209-214, Kailash Building26, Kasturba Gandhi Marg,\nNew Delhi,\nNew Delhi - 110001\n\nHDFC0000003\n\nGSTIN\n\nCIN\n\n06AABCO6063D1ZQ\n\nU63090DL2012PTC231770\n\nOravel Stays Private Limited\nRegistered Office: Delhi Rectangle Regus, Level 4, Rectangle 1, Commercial Complex D-4, Saket, New Delhi - 110017\nCorporate Office: 9th floor, Spaze Palazo, Southern Peripheral Road, Sec-69, Gurgaon -122001 | Phone: 080 100 444 66 | Email:\ncontactus@oyorooms.com",
+  "expected": {
+    "invoice_number": "IBZY2087",
+    "total": "1939.0",
+    "date": "2017-12-31"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "oyo.pdf"
+  }
+}

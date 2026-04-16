@@ -1,0 +1,17 @@
+{
+  "task_id": "C-007",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "FACTUUR.\n\nCoolblue B.V.\nWeena 664\n\nDat betaal ik zelf wel.\n\n3012 CN Rotterdam\nNederland\n\nPino Bluebird\nSessamestreet 32\n1025 RX Amsterdam\n\nwww.tabletcenter.nl\nKvK Rotterdam 24330087\nBTW NL810433941B01\n\nFactuurnummer: 993548900\n\nIBAN NL50INGB0683251309\n\nKlantnummer: 6669263\n\nBIC INGBNL2A\n\nFactuurdatum: 19 april 2014\nOrdernummer: 12572103\nOrderdatum: 18 april 2014\n\nArtikel\nApple iPad Air Wifi 16 GB Zilver\nIncl. Thuiskopieheffing: Thuiskopie €3.50\nSerienummer: SDMPP373MPP15\n\nAantal\n\nPrijs per stuk\n\n1\n\n€ 399,00\n\n1\n\nBTW Prijs incl. BTW\n21%\n\n€ 399,00\n\n21%\n\n€ 4,24\n\nDecoded Leather Slim Cover Apple iPad Air 2 Zwart\n\n1\n\n€ 69,99\n\n21%\n\n€ 69,99\n\nNintendo 3DS XL Wit + Blauw\n\n1\n\n€ 189,00\n\n21%\n\n€ 189,00\n\nNintendo AC-adapter\n\n1\n\n€ 14,99\n\n21%\n\n€ 14,99\n\nMario Kart 7 3DS\n\n1\n\n€ 44,99\n\n21%\n\n€ 44,99\n\nExclusief BTW\nBTW 21%\n\n€ 593,36\n€ 124,61\n\nTotaal\n\n€ 717,97\n\nSubtotaal\n\n€ 717,97\n\nTotaal\n''iDEAL'' op 21 april 2015\n''Rembours'' op 25 mei 2015\n\n€ 717,97\n€ 717,97\n€ 9,32\n\n''Afschrijvingskosten'' op 31 mei 2015\n\n€ -9,32\n\nPrinten? Niet nodig. Je kunt je factuur altijd terugvinden in je mail of in je Mijn Coolblue-account.\n\nAlles voor een glimlach.",
+  "expected": {
+    "invoice_number": "993548900",
+    "total": "717.97",
+    "date": "2014-04-19"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "coolblue1.pdf"
+  }
+}

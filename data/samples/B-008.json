@@ -1,0 +1,18 @@
+{
+  "task_id": "B-008",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 30118\n\nBill To:\n\nShip To:\n\nAdam Hart\n\nBunbury, Western\nAustralia, Australia\n\nDate:\n\nAug 22 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$6,637.37\n\nItem\n\nQuantity\n\nHarbour Creations Steel Folding Chair, Set of Two\n\n9\n\nRate\n\nAmount\n\n$811.13\n\n$7,300.21\n\nChairs, Furniture, FUR-CH-4560\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : IN-2012-AH100757-41143\n\nSubtotal:\n\n$7,300.21\n\nDiscount (10%):\n\n$730.02\n\nShipping:\n\n$67.18\n\nTotal:\n\n$6,637.37",
+  "expected": {
+    "invoice_number": "30118",
+    "vendor": "Adam Hart",
+    "total": "6637.37",
+    "date": "2012-08-22"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Adam Hart_30118.pdf"
+  }
+}

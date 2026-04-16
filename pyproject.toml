@@ -1,0 +1,8 @@
+[project]
+name = "skill-forge"
+version = "0.1.0"
+description = "Minimal experiment harness for automatically distilling reusable skills from successful traces."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

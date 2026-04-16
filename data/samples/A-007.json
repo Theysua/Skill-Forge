@@ -1,0 +1,18 @@
+{
+  "task_id": "A-007",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 38460\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\n12180, Troy, New\nYork, United States\n\nDate:\n\nApr 21 2012\n\nShip Mode:\n\nSecond Class\n\nBalance Due:\n\n$2,037.92\n\nItem\n\nQuantity\n\nStaples\n\n8\n\nRate\n\nAmount\n\n$247.84\n\n$1,982.72\n\nFasteners, Office Supplies, OFF-FA-6129\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AH10030140-41020\n\nSubtotal:\n\n$1,982.72\n\nShipping:\n\n$55.20\n\nTotal:\n\n$2,037.92",
+  "expected": {
+    "invoice_number": "38460",
+    "vendor": "Aaron Hawkins",
+    "total": "2037.92",
+    "date": "2012-04-21"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_38460.pdf"
+  }
+}

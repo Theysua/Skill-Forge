@@ -1,0 +1,16 @@
+{
+  "task_id": "C-006",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "Sammy Maystone\nsmaystone4@fake.com\n\nINVOICE\n# invoice_number_1\n\nBill To:\n\nShip To:\n\nTaylor Riddel\ntriddel9@fake.com\n\nTaylor's Store\ntriddel9@fake.com\n\nDate:\n\nJan 1, 2022\n\nPayment Terms:\n\nNet 30 days\n\nDue Date:\n\nJan 31, 2022\n\nPO Number:\n\npo_number_123\n\nBalance Due:\n\n$127.50\n\nItem\n\nQuantity\n\nRate\n\nAmount\n\nService A\n\n12\n\n$10.00\n\n$120.00\n\n5\n\n$1.50\n\n$7.50\n\nDescription: Repair\nNotes: Replaced capacitor\nParts: 1 x cap_a\nTax: 0.2%\nService B\nDescription: Cleaning\nNotes: Removed debris from case\nParts: 2 x shop supplies\nTax: 0.4%\n\nNotes:\nAll names are fictitious and in no way represent real people or places.\n\nSubtotal:\n\n$127.50\n\nTax (0%):\n\n$0.00\n\nTotal:\n\n$127.50",
+  "expected": {
+    "invoice_number": "invoice_number_1",
+    "date": "2022-01-01"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "SammyMaystoneLinesTest.pdf"
+  }
+}

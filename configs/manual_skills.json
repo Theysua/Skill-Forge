@@ -1,0 +1,50 @@
+{
+  "skills": [
+    {
+      "skill_id": "manual_invoice_extractor",
+      "name": "Manual invoice extractor",
+      "task_type": "invoice_extraction",
+      "applicable_groups": [
+        "A",
+        "B"
+      ],
+      "required_markers": [
+        "invoice",
+        "vendor",
+        "total"
+      ],
+      "input_requirements": [
+        "Plain text invoice-like input"
+      ],
+      "output_schema": {
+        "name": "invoice",
+        "fields": [
+          "invoice_number",
+          "vendor",
+          "total",
+          "date"
+        ],
+        "required": [
+          "invoice_number",
+          "vendor",
+          "total",
+          "date"
+        ]
+      },
+      "key_steps": [
+        "Find invoice markers",
+        "Extract labeled fields",
+        "Validate required fields"
+      ],
+      "failure_guards": [
+        "Fall back when invoice markers are absent"
+      ],
+      "confidence": 0.8,
+      "source_task_ids": [
+        "manual"
+      ],
+      "reuse_count": 0,
+      "success_count": 0
+    }
+  ]
+}

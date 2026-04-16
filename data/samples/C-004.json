@@ -1,0 +1,17 @@
+{
+  "task_id": "C-004",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "ALEXINUX\nde Lattre Alexis\n27 rue Henri Rolland\n69100 Villeurbanne\nFacture n° 2022089083\nDate : 28/11/2022\nNuméro de dossier : 365146 - ALEXINUX\n\nDésignation\n\nNombre\n\nP.U. HT\n\nle-tout-lyon.fr du 06/12/2022\n\nMontant HT\n45,93 €\n\nJustificatif PDF\n\n1\n\n0,75 €\n\n0,75 €\n\nJustificatif Papier\n\n0\n\n3,50 €\n\n0€\n\nTotal HT :\n\n46,68 €\n\nTVA 20% :\n\n9,34 €\n\nTotal TTC :\n\n56,02 €\n\nModes de règlement\nCB\nVous pouvez régler directement cette annonce en ligne en cliquant sur le lien fournit dans\nl’email d’envoi du devis ou en nous contactant par téléphone au 01 71 17 61 67. Le paiement\nCB est totalement sécurisé.\nChèque\nLe règlement par chèque n’est plus accepté.\nVirement\nBRED BANQUE POPULAIRE – Titulaire du compte : NETPRESSE\nIBAN : FR76 10107 00245 00617052317 39 - BIC : BREDFRPP\nTout retard de paiement fera l’objet d’une pénalité de retard calculée sur la base de trois fois le taux de l’intérêt légal (art L441-6 Code du\nCommerce) Aucun escompte ne sera accordé pour paiement anticipé, Indemnité forfaitaire de recouvrement : 40€. TVA acquittée sur les\nencaissements.\n\nNETPRESSE\nSiège social : 16 rue Mollien - 92100 BOULOGNE – Tél : 01 71 17 61 67 – annonce@publicationannoncelegale.fr\nSarl au capital de 10 000€ - RSC Paris B 530 848 134 – Siret 53084813400017 – TVA F63530848134\nFacture n° 2022089083 - Page 1/1\nPowered by TCPDF (www.tcpdf.org)",
+  "expected": {
+    "invoice_number": "2022089083",
+    "total": "56.02",
+    "date": "2022-11-28"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "NetpresseInvoice.pdf"
+  }
+}

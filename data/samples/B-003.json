@@ -1,0 +1,18 @@
+{
+  "task_id": "B-003",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 6817\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\nVilla Canales,\nGuatemala,\nGuatemala\n\nDate:\n\nOct 23 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$10,672.30\n\nItem\n\nQuantity\n\nSamsung Smart Phone, VoIP\n\n5\n\nRate\n\nAmount\n\n$2,120.80\n\n$10,604.00\n\nPhones, Technology, TEC-PH-5841\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : MX-2012-AH1003051-41205\n\nSubtotal:\n\n$10,604.00\n\nShipping:\n\n$68.30\n\nTotal:\n\n$10,672.30",
+  "expected": {
+    "invoice_number": "6817",
+    "vendor": "Aaron Hawkins",
+    "total": "10672.30",
+    "date": "2012-10-23"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_6817.pdf"
+  }
+}

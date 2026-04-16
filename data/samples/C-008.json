@@ -1,0 +1,17 @@
+{
+  "task_id": "C-008",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "FACTUUR.\n\nCoolblue B.V.\nWeena 664\n\nDat betaal ik zelf wel.\n\n3012 CN Rotterdam\nNederland\n\nPino Bluebird\nSessamestreet 32\n1025 RX Amsterdam\n\nwww.laptopshop.nl\nKvK Rotterdam 24330087\nBTW NL810433941B01\n\nFactuurnummer: 992288600\n\nIBAN NL50INGB0683251309\n\nKlantnummer: 6669263\n\nBIC INGBNL2A\n\nFactuurdatum: 29 maart 2014\nOrdernummer: 12508334\nOrderdatum: 29 maart 2014\n\nAantal\n\nArtikel\n\nPrijs per stuk\n\nBTW Prijs incl. BTW\n\nDecoded Leather Sleeve 15,4'' Vintage Bruin\n\n2\n\n€ 99,99\n\n21%\n\n€ 199,98\n\nApple MacBook Pro Retina 13,3'' + Apple Magic Mouse\n\n1\n\n€ 2.321,00\n\n21%\n\n€ 2.321,00\n\n21%\n\n€ 4,24\n\nApple MacBook Pro Retina 15,4'' 256 GB\nIncl. Thuiskopieheffing: Thuiskopie €3.50\n\nApple Magic Mouse\n\n1\n1\n\n1\n\nMicrosoft Office Mac Home and Student 2011 NL PKC\n\n1\n\n€ 124,99\n\n21%\n\n€ 124,99\n\nHP USB 3.0 Port Replicator 3005pr (H1L08ET)\n\n1\n\n€ 159,99\n\n21%\n\n€ 159,99\n\nMSI GS60 2QE-226NL Ghost Pro\n\n1\n\n€ 1.999,00\n\n21%\n\n€ 1.999,00\n\nHex Outpost Origin Rugzak 15'' Grijs\n\n1\n\n€ 79,99\n\n21%\n\n€ 79,99\n\nCase-Mate Barely There Case Sony Xperia Z3 Transparant\n\n1\n\n€ 19,99\n\n21%\n\n€ 19,99\n\nSerienummer: GS60 2QE-226NLK141900003666\n\nExclusief BTW\nBTW 21%\n\n€ 4.053,67\n€ 851,27\n\nTotaal\n\n€ 4.904,94\n\nSubtotaal\n\n€ 4.904,94\n\nTotaal\n''iDEAL'' op 31 maart 2014\n\n€ 4.904,94\n€ 4.904,94\n\nPrinten? Niet nodig. Je kunt je factuur altijd terugvinden in je mail of in je Mijn Coolblue-account.\n\nAlles voor een glimlach.",
+  "expected": {
+    "invoice_number": "992288600",
+    "total": "4904.94",
+    "date": "2014-03-29"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "coolblue2.pdf"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "A-010",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 47905\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\nKamina, Katanga,\nDemocratic Republic\nof the Congo\n\nDate:\n\nSep 13 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$23,581.71\n\nItem\n\nQuantity\n\nApple Smart Phone, Full Size\n\n6\n\nRate\n\nAmount\n\n$3,817.26\n\n$22,903.56\n\nPhones, Technology, TEC-PH-3148\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CG-2012-AH1003033-41165\n\nSubtotal:\n\n$22,903.56\n\nShipping:\n\n$678.15\n\nTotal:\n\n$23,581.71",
+  "expected": {
+    "invoice_number": "47905",
+    "vendor": "Aaron Hawkins",
+    "total": "23581.71",
+    "date": "2012-09-13"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_47905.pdf"
+  }
+}

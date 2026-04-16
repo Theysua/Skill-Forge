@@ -1,0 +1,15 @@
+{
+  "name": "order",
+  "fields": [
+    "order_number",
+    "vendor",
+    "total",
+    "date"
+  ],
+  "required": [
+    "order_number",
+    "vendor",
+    "total",
+    "date"
+  ]
+}

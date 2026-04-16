@@ -1,0 +1,18 @@
+{
+  "task_id": "B-006",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 21617\n\nBill To:\n\nShip To:\n\nAdam Bellavance\n\nDenpasar, Bali,\nIndonesia\n\nDate:\n\nMay 31 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$6,263.17\n\nItem\n\nQuantity\n\nHarbour Creations Swivel Stool, Black\n\n8\n\nRate\n\nAmount\n\n$1,037.71\n\n$8,301.68\n\nChairs, Furniture, FUR-CH-4562\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : IN-2012-AB1006059-41060\n\nSubtotal:\n\n$8,301.68\n\nDiscount (27%):\n\n$2,241.45\n\nShipping:\n\n$202.94\n\nTotal:\n\n$6,263.17",
+  "expected": {
+    "invoice_number": "21617",
+    "vendor": "Adam Bellavance",
+    "total": "6263.17",
+    "date": "2012-05-31"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Adam Bellavance_21617.pdf"
+  }
+}

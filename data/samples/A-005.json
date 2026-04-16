@@ -1,0 +1,18 @@
+{
+  "task_id": "A-005",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 36652\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\n90004, Los Angeles,\nCalifornia, United\nStates\n\nDate:\n\nMay 12 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$17.15\n\nItem\n\nQuantity\n\nRate\n\nAmount\n\nEcoTones Memo Sheets\n\n2\n\n$8.00\n\n$16.00\n\nPaper, Office Supplies, OFF-PA-4014\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AH10030140-41041\n\nSubtotal:\n\n$16.00\n\nShipping:\n\n$1.15\n\nTotal:\n\n$17.15",
+  "expected": {
+    "invoice_number": "36652",
+    "vendor": "Aaron Hawkins",
+    "total": "17.15",
+    "date": "2012-05-12"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_36652.pdf"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "task_id": "C-001",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "Amazon Web Services Invoice\nEmail or talk to us about your AWS account or bill, visit aws.amazon.com/contact-us/\nAccount number:\n\n296664039561\nBill to Address:\n\nATTN: iViveLabs Limited\n93B Sai Yu Chung\nYuen Long, N.T., 0000, HK\n\nInvoice Summary\nInvoice Number:\nInvoice Date:\n\n42183017\nAugust 3 , 2014\n\nTOTAL AMOUNT DUE ON August 3 , 2014\n\n$4.11\n\nThis invoice is for the billing period July 1 - July 31 , 2014\nGreetings from Amazon Web Services, we're writing to provide you with an electronic invoice for your use of AWS services. Additional information\nregarding your bill, individual service charge details, and your account history are available on the Account Activity Page.\n\nSummary\nAWS Service Charges\n\n$4.11\n\nCharges\n\n$4.11\n\nCredits\n\n$0.00\n\nTax *\n\n$0.00\n\nTotal for this invoice\n\n$4.11\n\nDetail\nAWS Data Transfer\n\n$0.01\n\nCharges\n\n$0.01\n\nVAT **\n\n$0.00\n\nAmazon Elastic Compute Cloud\n\n$1.87\n\nCharges\n\n$1.87\n\nVAT **\n\n$0.00\n\nAmazon Glacier\n\n$2.22\n\nCharges\n\n$2.22\n\nVAT **\n\n$0.00\n\nAmazon Simple Storage Service\n\n$0.01\n\nCharges\n\n$0.01\n\nVAT **\n\n$0.00\n\n* May include estimated US sales tax, VAT, GST and CT\n** This is not a VAT invoice\n*** Check the GST statement attached at the end of this Invoice\nfor details\n† Usage and recurring charges for this statement period will be charged on\nyour next billing date. The amount of your actual charges for this statement\nperiod may differ from the charges shown on this page. The charges\nshown on this page do not include any additional usage charges accrued\nduring this statement period after the date you are viewing this page. Also,\none-time fees and subscription charges are assessed separately, on the\ndate that they occur.\nAll charges and prices are in US Dollars\nAll AWS Services are sold by Amazon Web Services, Inc.\n\nService Provider:\n(Not to be used for payment remittance)\nAmazon Web Services, Inc.\n410 Terry Ave North\nSeattle, WA 98109-5210, US\n\n1",
+  "expected": {
+    "invoice_number": "42183017",
+    "total": "4.11",
+    "date": "2014-08-03"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "AmazonWebServices.pdf"
+  }
+}

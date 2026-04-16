@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+generated/logs/*.jsonl
+generated/logs/*.json
+generated/skills/*.json
+generated/skills/**/*.json
+!generated/logs/.gitkeep
+!generated/skills/.gitkeep

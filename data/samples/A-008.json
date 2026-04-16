@@ -1,0 +1,18 @@
+{
+  "task_id": "A-008",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 40100\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\n10035, New York City,\nNew York, United\nStates\n\nDate:\n\nDec 30 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$112.53\n\nItem\n\nQuantity\n\nVerbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 10/Pack\n\n3\n\nRate\n\nAmount\n\n$34.77\n\n$104.31\n\nAccessories, Technology, TEC-AC-6340\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AH10030140-41273\n\nSubtotal:\n\n$104.31\n\nShipping:\n\n$8.22\n\nTotal:\n\n$112.53",
+  "expected": {
+    "invoice_number": "40100",
+    "vendor": "Aaron Hawkins",
+    "total": "112.53",
+    "date": "2012-12-30"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_40100.pdf"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "A-001",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 36258\n\nBill To:\n\nShip To:\n\nAaron Bergman\n\n98103, Seattle,\nWashington, United\nStates\n\nDate:\n\nMar 06 2012\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$50.10\n\nItem\n\nQuantity\n\nGlobal Push Button Manager's Chair, Indigo\n\n1\n\nRate\n\nAmount\n\n$48.71\n\n$48.71\n\nChairs, Furniture, FUR-CH-4421\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AB10015140-40974\n\nSubtotal:\n\n$48.71\n\nDiscount (20%):\n\n$9.74\n\nShipping:\n\n$11.13\n\nTotal:\n\n$50.10",
+  "expected": {
+    "invoice_number": "36258",
+    "vendor": "Aaron Bergman",
+    "total": "50.10",
+    "date": "2012-03-06"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Bergman_36258.pdf"
+  }
+}

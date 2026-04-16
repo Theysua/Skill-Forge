@@ -1,0 +1,18 @@
+{
+  "task_id": "B-010",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 36279\n\nBill To:\n\nShip To:\n\nAdam Hart\n\n92646, Huntington\nBeach, California,\nUnited States\n\nDate:\n\nNov 15 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$11.95\n\nItem\n\nQuantity\n\nRate\n\nAmount\n\nPermanent Self-Adhesive File Folder Labels for Typewriters by\n\n2\n\n$5.22\n\n$10.44\n\nUniversal\nLabels, Office Supplies, OFF-LA-5591\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AH10075140-41228\n\nSubtotal:\n\n$10.44\n\nShipping:\n\n$1.51\n\nTotal:\n\n$11.95",
+  "expected": {
+    "invoice_number": "36279",
+    "vendor": "Adam Hart",
+    "total": "11.95",
+    "date": "2012-11-15"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Adam Hart_36279.pdf"
+  }
+}

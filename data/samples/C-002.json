@@ -1,0 +1,17 @@
+{
+  "task_id": "C-002",
+  "group": "C",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a different public invoice fixture set.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "Global Wholesaler\nAzure Interior\n4557 De Silva St\nFremont CA 94538\nUnited States\n\nYourCompany, Mitchell Admin\n215 Vine St\nScranton PA 18503\nUnited States\n\nInvoice INV/2023/03/0008\nInvoice Date:\n03/20/2023\n\nDue Date:\n04/04/2023\n\nDescription\n\nReference:\nCUSTREF123\n\nQuantity\n\nUnit Price\n\nDisc.% Taxes\n\nAmount\n\n[17589684] Beeswax XL\nAcme beeswax\n\n1.00 kg\n\n42.00\n\n0.00 15.00%\n\n$ 42.00\n\n[FURN_7777] Office Chair\n\n1.00 Units\n\n70.00\n\n0.00 15.00%\n\n$ 70.00\n\n--- Non Food ---\n\nSubtotal $ 112.00\n--- Food Products --*987123* Olive Oil\n\n1.00 L\n\n1.00\n\n10.00 15.00%\n\n15.00 g\n\n10.00\n\n0.00\n\n$ 0.90\n\nOur Olive Oil is delivered in a re-usable glass container\n[LUX_TRF] Luxury Truffles\n\n$ 150.00\nSubtotal $ 150.90\n\nSubtotal\n\n$ 262.90\n\nTax 15% on $ 112.90\n\n$ 16.94\n\nTotal\n\n$ 279.84\n\nPlease use the following communication for your payment : 202309097001\nPayment terms: 15 Days\nBank Account: US1234567890\nDue to global inflation our payment term has changed to 15 days.\nIncoterm: DPU - DELIVERED AT PLACE UNLOADED\n\n(870)-931-0505 azure.Interior24@example.com http://www.azure-interior.com\nPage: 1 / 1",
+  "expected": {
+    "invoice_number": "INV/2023/03/0008",
+    "total": "279.84",
+    "date": "2023-03-20"
+  },
+  "source": {
+    "name": "invoice-x/invoice2data",
+    "file": "AzureInterior.pdf"
+  }
+}

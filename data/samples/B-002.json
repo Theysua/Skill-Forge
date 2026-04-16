@@ -1,0 +1,18 @@
+{
+  "task_id": "B-002",
+  "group": "B",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 49674\n\nBill To:\n\nShip To:\n\nAaron Hawkins\n\nKryvyy Rih,\nDnipropetrovs'k,\nUkraine\n\nDate:\n\nFeb 20 2013\n\nShip Mode:\n\nFirst Class\n\nBalance Due:\n\n$8,376.32\n\nItem\n\nQuantity\n\nHon Rocking Chair, Black\n\n8\n\nRate\n\nAmount\n\n$1,025.52\n\n$8,204.16\n\nChairs, Furniture, FUR-CH-4682\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : UP-2013-AH10030137-41325\n\nSubtotal:\n\n$8,204.16\n\nShipping:\n\n$172.16\n\nTotal:\n\n$8,376.32",
+  "expected": {
+    "invoice_number": "49674",
+    "vendor": "Aaron Hawkins",
+    "total": "8376.32",
+    "date": "2013-02-20"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Hawkins_49674.pdf"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task_id": "A-003",
+  "group": "A",
+  "task_type": "invoice_extraction",
+  "description": "Extract invoice fields from a PDF text layer.",
+  "schema_path": "data/schemas/invoice_public.json",
+  "content": "SuperStore\n\nINVOICE\n# 39519\n\nBill To:\n\nShip To:\n\nAaron Bergman\n\n76017, Arlington,\nTexas, United States\n\nDate:\n\nFeb 19 2012\n\nShip Mode:\n\nStandard Class\n\nBalance Due:\n\n$22.17\n\nItem\n\nQuantity\n\nAkro Stacking Bins\n\n2\n\nRate\n\nAmount\n\n$12.62\n\n$25.25\n\nStorage, Office Supplies, OFF-ST-3078\n\nNotes:\nThanks for your business!\nTerms:\nOrder ID : CA-2012-AB10015140-40958\n\nSubtotal:\n\n$25.25\n\nDiscount (20%):\n\n$5.05\n\nShipping:\n\n$1.97\n\nTotal:\n\n$22.17",
+  "expected": {
+    "invoice_number": "39519",
+    "vendor": "Aaron Bergman",
+    "total": "22.17",
+    "date": "2012-02-19"
+  },
+  "source": {
+    "name": "femstac/Sample-Pdf-invoices",
+    "file": "invoice_Aaron Bergman_39519.pdf"
+  }
+}
